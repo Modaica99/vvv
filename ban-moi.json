@@ -1,6 +1,6 @@
 {
- "so": 3,
- "ten": "Nút Đăng nhập, Đăng ký",
- "tep": "ban-3.bin",
- "sha256": "3f7b8473ed64b25087408d4f2ecef2760ca9d3b169872fc22e3f6cef109523f6"
+ "so": 4,
+ "ten": "Học viện số, tên đăng nhập và mật khẩu, Google tự cập nhật",
+ "tep": "ban-4.bin",
+ "sha256": "2dc68dcc242fae0a4a66c4b4e710f6ab1e11305e042d5138fa44f4afc95a0693"
 }
